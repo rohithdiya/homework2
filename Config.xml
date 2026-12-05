@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="https://www.springframework.org/schema/beans"
+    xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="air" class="abhi.homework2.Air" />
+	<bean id="water" class="abhi.homework2.Water" />
+	<bean id="road" class="abhi.homework2.Road" />
+	
+	<bean id="transport" class="abhi.homework2.Transport">
+		<property name="transportBy" ref="air" />
+		<constructor-arg name="transportBy" ref="water" />
+	</bean>
+
+</beans>
