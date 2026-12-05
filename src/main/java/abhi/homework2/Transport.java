@@ -12,7 +12,7 @@ public class Transport {
 		
 	}
 	
-	public void setTransport(TransportBy transportBy) {
+	public void setTransportBy(TransportBy transportBy) {
 		this.transportBy = transportBy;
 	}
 	
